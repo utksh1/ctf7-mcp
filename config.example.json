@@ -1,0 +1,18 @@
+{
+  "active": "ctf7",
+  "ctfs": {
+    "ctf7": {
+      "base_url": "https://ctf7.com",
+      "event_slug": "black-hat-india",
+      "platform": "console",
+      "session_cookie": "sessionid=YOUR_SESSION_COOKIE_HERE"
+    },
+    "some-ctfd": {
+      "base_url": "https://ctf.example.com",
+      "event_slug": null,
+      "platform": "ctfd",
+      "session_cookie": null,
+      "api_token": "YOUR_CTFD_PERSONAL_ACCESS_TOKEN"
+    }
+  }
+}
